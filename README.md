@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/unsw-commerce-student-resume-template?ref=github)
 
-![UNSW Commerce Student Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a26c34-2000-7230-ae50-1822820d0afe/1797146923760.webp)
+![UNSW Commerce Student Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a26c34-2000-7230-ae50-1822820d0afe/1797406455661.webp)
 
 [Download the sample PDF](unsw-commerce-student-resume-template.pdf)
 
