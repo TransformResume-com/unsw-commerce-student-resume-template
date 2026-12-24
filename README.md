@@ -10,6 +10,14 @@
 
 A two-page resume for university commerce, finance and accounting students. Starts with a short career profile, then education, relevant and additional work, extracurricular involvement, skills, interests and referees, with roles and dates lined up on the right.
 
+## Who this is for
+
+Students and graduates of UNSW Commerce Student (UNSW) writing a resume or CV for internships, placements and jobs.
+
+## Keywords
+
+UNSW Commerce Student resume template, UNSW Commerce Student resume, UNSW Commerce Student CV, UNSW resume template, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
